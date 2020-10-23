@@ -1,4 +1,4 @@
-# pangadfs Roadmap
+# pangadfs Initial Roadmap (as of 10/23/2020)
 
 * Basic functionality implemented in v1 by 10/23/2020 (COMPLETE).
 
