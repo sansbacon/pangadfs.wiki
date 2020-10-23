@@ -1,1 +1,13 @@
-Welcome to the pangadfs wiki!
+# pangadfs Roadmap
+
+* Basic functionality implemented in v1 by 10/23/2020 (COMPLETE).
+
+* Port over setting framework from pydfs-lineup-optimizer by 10/30/2020.
+
+* Complete framework for plugins - allow custom populate, breed, and mutate methods by 11/15/2020.
+
+* Complete framework for transformers - convert projections from various sources and lineups from pydfs-lineup-optimizer for use in pangadfs by 11/22/2020.
+
+* Performance improvements in algorithm, better use of multiprocessing, etc. by 11/30/2020.
+
+* Release version 0.2 by 12/1/2020.
